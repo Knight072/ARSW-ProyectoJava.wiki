@@ -5,7 +5,7 @@
 ---
 
 ### Summary
-"Thieves and Cops: The Treasure Hunt" is an online multiplayer game where one player assumes the role of a thief who must collect hidden treasures on a dynamic map, while the other players act as police officers who try to capture him or recover the treasures before . that the thief accumulates enough points to win. The game takes place in a changing environment that is updated periodically to maintain excitement and challenge.
+"Thieves and Cops: The Treasure Hunt" is an online multiplayer game where one player assumes the role of a thief who must collect hidden treasures on a dynamic map, while the other players act as police officers who try to capture him or recover the treasures before the thief accumulates enough points to win. The game takes place in a changing environment that is updated periodically to maintain excitement and challenge.
 
 ---
 
