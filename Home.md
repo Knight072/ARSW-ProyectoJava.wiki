@@ -1,4 +1,4 @@
-# Thieves and police: The search for treasures
+# Thieves and police: The Treasure Hunt
 
 ### Autor: Daniel Felipe Rojas Hernández
 
