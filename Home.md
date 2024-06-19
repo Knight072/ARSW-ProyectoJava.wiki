@@ -89,7 +89,7 @@ The game addresses the need for dynamic and strategic multiplayer experiences wh
 - The selection must be equitable and not favor any player.
 
 #### User Story 2: Treasure Collection
-**Like** thief  
+**As** a thief  
 **I want** to be able to collect treasures scattered around the map  
 **To** earn points and get closer to victory.
 
@@ -99,7 +99,7 @@ The game addresses the need for dynamic and strategic multiplayer experiences wh
 - Accumulated points should be reflected in the thief's user interface.
 
 #### User Story 3: Treasure Recovery (Police)
-**Like** police  
+**As** a police  
 **I want** to be able to recover the treasures scattered on the map  
 **To** prevent the thief from accumulating points and get closer to victory.
 
@@ -122,7 +122,7 @@ The game addresses the need for dynamic and strategic multiplayer experiences wh
 - The map change must be announced to all players with a visible notification.
 
 #### User Story 5: Capture the Thief
-**Like** police  
+**As** a police  
 **I want** to be able to capture the thief  
 **To** win the game and prevent the thief from accumulating enough points.
 
