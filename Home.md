@@ -25,7 +25,7 @@ The game addresses the need for dynamic and strategic multiplayer experiences wh
 
 #### Supporting Diagrams and Images
 
-##### Map Imagen
+##### Map Image
 ![image](https://github.com/Knight072/ARSW-ProyectoJava/assets/116401447/20a307f8-d2c2-47c1-a2da-4acf53da5118)
 
 
