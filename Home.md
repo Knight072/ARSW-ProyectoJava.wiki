@@ -79,7 +79,7 @@ The game addresses the need for dynamic and strategic multiplayer experiences wh
 ---
 
 #### User Story 1: Thief Selection
-**As a player  
+**Like** a player  
 **I want** the system to randomly select who will be the thief at the start of the game  
 **So** that the game is fair and everyone has the same opportunity to be the thief.
 
