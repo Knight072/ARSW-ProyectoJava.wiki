@@ -1,35 +1,36 @@
-# Ladrones y Policías: La Búsqueda de Tesoros
+# Thieves and police: The search for treasures
 
 ### Autor: Daniel Felipe Rojas Hernández
 
 ---
 
-### Resumen
-"Ladrones y Policías: La Búsqueda de Tesoros" es un juego multijugador en línea donde un jugador asume el rol de un ladrón que debe recolectar tesoros ocultos en un mapa dinámico, mientras los demás jugadores actúan como policías que intentan capturarlo o recuperar los tesoros antes de que el ladrón acumule suficientes puntos para ganar. El juego se desarrolla en un entorno cambiante que se actualiza periódicamente para mantener la emoción y el desafío.
+### Summary
+"Thieves and Cops: The Treasure Hunt" is an online multiplayer game where one player assumes the role of a thief who must collect hidden treasures on a dynamic map, while the other players act as police officers who try to capture him or recover the treasures before . that the thief accumulates enough points to win. The game takes place in a changing environment that is updated periodically to maintain excitement and challenge.
 
 ---
 
-### Descripción
+### Description
 
-#### Antecedentes
-Existen varios juegos que mezclan elementos de "policías y ladrones" con la recolección de objetos y la estrategia, como "Jail Break: Cops Vs Robbers", "Pixel’s Unknown Battle Ground", y "Mad GunZ: Battle Royale". Estos juegos han demostrado ser populares debido a su combinación de estrategia, acción y trabajo en equipo, lo que los hace emocionantes y dinámicos.
+#### Background
+There are several games that mix elements of "cops and robbers" with item collecting and strategy, such as "Jail Break: Cops Vs Robbers", "Pixel's Unknown Battle Ground", and "Mad GunZ: Battle Royale". These games have proven popular due to their combination of strategy, action and teamwork, making them exciting and dynamic.
 
-#### Problema que se Resuelve
-El juego aborda la necesidad de experiencias multijugador dinámicas y estratégicas donde los jugadores puedan disfrutar de roles distintos en cada partida. Se introduce cambios de mapa en tiempo real que afectan la estrategia y mantienen el interés de los jugadores. Además, permite que todos los jugadores perciban los cambios del mapa al mismo tiempo.
+#### Problem to be Solved
+The game addresses the need for dynamic and strategic multiplayer experiences where players can enjoy different roles in each match. Map changes are introduced in real time that affect strategy and keep players interested. Additionally, it allows all players to notice map changes at the same time.
 
-#### Mecánicas del Juego
-- **Ladrón:** El jugador que asume el rol de ladrón debe buscar y recolectar tesoros dispersos por el mapa para ganar puntos. El ladrón gana si acumula suficientes puntos antes de ser capturado por los policías.
-- **Policías:** Los jugadores que asumen el rol de policías deben intentar capturar al ladrón o recuperar los tesoros para evitar que el ladrón acumule puntos. Los policías solo pueden llevar un tesoro a la vez y deben llevarlo de vuelta a su base antes de poder recuperar otro tesoro o intentar capturar al ladrón.
-- **Mapa Dinámico:** El mapa cambia periódicamente, redistribuyendo los tesoros y proporcionando nuevos desafíos para los jugadores.
+#### Game Mechanics
+- **Thief:** The player who assumes the role of thief must search and collect treasures scattered around the map to earn points. The thief wins if he accumulates enough points before being caught by the police.
+- **Police:** Players who assume the role of police must try to capture the thief or recover the treasures to prevent the thief from accumulating points. Cops can only carry one treasure at a time and must take it back to their base before they can recover another treasure or attempt to capture the thief.
+- **Dynamic Map:** The map changes periodically, redistributing treasures and providing new challenges for players.
 
 
-#### Diagramas e Imágenes de Apoyo
+#### Supporting Diagrams and Images
 
-##### Imagen Mapa
+##### Map Imagen
 ![image](https://github.com/Knight072/ARSW-ProyectoJava/assets/116401447/20a307f8-d2c2-47c1-a2da-4acf53da5118)
 
 
-##### Diagrama del Flujo del Juego
+##### Game Flow Diagram
+
 ```plaintext
 +---------------------+
 | Inicio del Juego    |
@@ -74,69 +75,69 @@ El juego aborda la necesidad de experiencias multijugador dinámicas y estratég
 +---------------------+
 ```
 
-### Historias de Usuario
+### User Stories
 ---
 
-#### Historia de Usuario 1: Selección del Ladrón
-**Como** jugador  
-**Quiero** que el sistema seleccione al azar quién será el ladrón al inicio del juego  
-**Para** que el juego sea justo y todos tengan la misma oportunidad de ser el ladrón.
+#### User Story 1: Thief Selection
+**As a player  
+**I want** the system to randomly select who will be the thief at the start of the game  
+**So** that the game is fair and everyone has the same opportunity to be the thief.
 
-**Criterios de Aceptación:**
-- El sistema debe seleccionar al azar a un jugador como el ladrón al inicio de cada partida.
-- Los demás jugadores deben ser notificados de su rol como policías.
-- La selección debe ser equitativa y no favorecer a ningún jugador.
+**Criteria of acceptance:**
+- The system must randomly select a player as the thief at the beginning of each game.
+- Other players must be notified of their role as police officers.
+- The selection must be equitable and not favor any player.
 
-#### Historia de Usuario 2: Recolección de Tesoros
-**Como** ladrón  
-**Quiero** poder recoger tesoros dispersos en el mapa  
-**Para** ganar puntos y acercarme a la victoria.
+#### User Story 2: Treasure Collection
+**Like** thief  
+**I want** to be able to collect treasures scattered around the map  
+**To** earn points and get closer to victory.
 
-**Criterios de Aceptación:**
-- Los tesoros deben estar dispersos aleatoriamente en el mapa.
-- Cada tesoro debe otorgar una cantidad definida de puntos al ladrón.
-- Los puntos acumulados deben reflejarse en la interfaz de usuario del ladrón.
+**Criteria of acceptance:**
+- Treasures should be scattered randomly on the map.
+- Each treasure must give a defined amount of points to the thief.
+- Accumulated points should be reflected in the thief's user interface.
 
-#### Historia de Usuario 3: Recuperación de Tesoros (Policías)
-**Como** policía  
-**Quiero** poder recuperar los tesoros dispersos en el mapa  
-**Para** evitar que el ladrón acumule puntos y acercarme a la victoria.
+#### User Story 3: Treasure Recovery (Police)
+**Like** police  
+**I want** to be able to recover the treasures scattered on the map  
+**To** prevent the thief from accumulating points and get closer to victory.
 
-**Criterios de Aceptación:**
-- Los tesoros deben estar dispersos aleatoriamente en el mapa.
-- Los policías deben tener la capacidad de recuperar los tesoros.
-- Los policías solo pueden llevar un tesoro a la vez.
-- Los policías deben llevar el tesoro a su base para poder recuperar otro tesoro o intentar capturar al ladrón.
-- La recuperación de tesoros debe ser notificada a todos los jugadores.
-- Los tesoros recuperados deben ser eliminados del mapa y no pueden ser recolectados nuevamente por el ladrón.
+**Criteria of acceptance:**
+- Treasures should be scattered randomly on the map.
+- Police officers must have the ability to recover treasures.
+- Police officers can only carry one treasure at a time.
+- The police must take the treasure to their base to recover another treasure or try to capture the thief.
+- Treasure recovery must be notified to all players.
+- Recovered treasures must be removed from the map and cannot be collected again by the thief.
 
-#### Historia de Usuario 4: Cambio de Mapa
-**Como** jugador  
-**Quiero** que el mapa cambie periódicamente  
-**Para** mantener el juego interesante y desafiante.
+#### User Story 4: Map Change
+**As a player  
+**I want** the map to change periodically  
+**To** keep the game interesting and challenging.
 
-**Criterios de Aceptación:**
-- El mapa debe cambiar automáticamente después de un período definido (por ejemplo, cada 5 minutos).
-- Los tesoros deben redistribuirse en el nuevo mapa.
-- El cambio de mapa debe ser anunciado a todos los jugadores con una notificación visible.
+**Criteria of acceptance:**
+- The map should change automatically after a defined period (e.g. every 5 minutes).
+- Treasures must be redistributed on the new map.
+- The map change must be announced to all players with a visible notification.
 
-#### Historia de Usuario 5: Captura del Ladrón
-**Como** policía  
-**Quiero** poder capturar al ladrón  
-**Para** ganar el juego y evitar que el ladrón acumule suficientes puntos.
+#### User Story 5: Capture the Thief
+**Like** police  
+**I want** to be able to capture the thief  
+**To** win the game and prevent the thief from accumulating enough points.
 
-**Criterios de Aceptación:**
-- Los policías deben tener una mecánica clara para capturar al ladrón (por ejemplo, tocar al ladrón).
-- La captura debe ser notificada a todos los jugadores.
-- El juego debe terminar si el ladrón es capturado.
+**Criteria of acceptance:**
+- Police officers must have a clear mechanic to capture the thief (e.g. touching the thief).
+- The capture must be notified to all players.
+- The game must end if the thief is caught.
 
-#### Historia de Usuario 6: Interfaz de Usuario
-**Como** jugador  
-**Quiero** una interfaz de usuario clara y funcional  
-**Para** entender mi rol, puntuación y el estado del juego.
+#### User Story 6: User Interface
+**As a player  
+**I want** a clear and functional user interface  
+**To** understand my role, score and the state of the game.
 
-**Criterios de Aceptación:**
-- La interfaz debe mostrar claramente si el jugador es un ladrón o un policía.
-- Debe mostrar la puntuación actual del ladrón.
-- Debe incluir un temporizador para el cambio de mapa.
-- Debe notificar eventos importantes como la captura del ladrón o el cambio de mapa.
+**Criteria of acceptance:**
+- The interface should clearly show whether the player is a thief or a police officer.
+- Should show the thief's current score.
+- Must include a timer for map change.
+- You must notify important events such as the capture of the thief or the change of map.
