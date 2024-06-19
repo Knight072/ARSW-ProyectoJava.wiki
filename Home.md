@@ -15,7 +15,7 @@
 Existen varios juegos que mezclan elementos de "policías y ladrones" con la recolección de objetos y la estrategia, como "Jail Break: Cops Vs Robbers", "Pixel’s Unknown Battle Ground", y "Mad GunZ: Battle Royale". Estos juegos han demostrado ser populares debido a su combinación de estrategia, acción y trabajo en equipo, lo que los hace emocionantes y dinámicos.
 
 #### Problema que se Resuelve
-El juego aborda la necesidad de experiencias multijugador dinámicas y estratégicas donde los jugadores puedan disfrutar de roles distintos en cada partida. A diferencia de muchos juegos estáticos, nuestro juego introduce cambios de mapa en tiempo real que afectan la estrategia y mantienen el interés de los jugadores. Además, permite que todos los jugadores perciban los cambios del mapa al mismo tiempo, fomentando una experiencia competitiva equilibrada.
+El juego aborda la necesidad de experiencias multijugador dinámicas y estratégicas donde los jugadores puedan disfrutar de roles distintos en cada partida. Se introduce cambios de mapa en tiempo real que afectan la estrategia y mantienen el interés de los jugadores. Además, permite que todos los jugadores perciban los cambios del mapa al mismo tiempo.
 
 #### Mecánicas del Juego
 - **Ladrón:** El jugador que asume el rol de ladrón debe buscar y recolectar tesoros dispersos por el mapa para ganar puntos. El ladrón gana si acumula suficientes puntos antes de ser capturado por los policías.
