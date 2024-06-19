@@ -79,7 +79,7 @@ The game addresses the need for dynamic and strategic multiplayer experiences wh
 ---
 
 #### User Story 1: Thief Selection
-**Like** a player  
+**As** a player  
 **I want** the system to randomly select who will be the thief at the start of the game  
 **So** that the game is fair and everyone has the same opportunity to be the thief.
 
@@ -112,7 +112,7 @@ The game addresses the need for dynamic and strategic multiplayer experiences wh
 - Recovered treasures must be removed from the map and cannot be collected again by the thief.
 
 #### User Story 4: Map Change
-**Like** a player  
+**As** a player  
 **I want** the map to change periodically  
 **To** keep the game interesting and challenging.
 
@@ -132,7 +132,7 @@ The game addresses the need for dynamic and strategic multiplayer experiences wh
 - The game must end if the thief is caught.
 
 #### User Story 6: User Interface
-**Like** a player  
+**As** a player  
 **I want** a clear and functional user interface  
 **To** understand my role, score and the state of the game.
 
